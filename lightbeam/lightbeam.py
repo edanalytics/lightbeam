@@ -284,7 +284,7 @@ class Lightbeam:
                 if os.path.isfile(possible_file):
                     file_list.append(possible_file)
                     file_added = True
-                possible_dir = os.path.join(self.config["data_dir"] + cased_endpoint)
+                possible_dir = os.path.join(self.config["data_dir"], cased_endpoint)
                 if os.path.isdir(possible_dir):
                     for file in os.listdir(possible_dir):
                         if file.endswith("." + ext):
